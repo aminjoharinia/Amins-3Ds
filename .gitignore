@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.lck
+~*
+# ready-to-upload zips and texts for GrabCAD and others, not part of the repository
+/upload/
+# SolidCraft lock files (contain user and computer name)
+.~*.lock
